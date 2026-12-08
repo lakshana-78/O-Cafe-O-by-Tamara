@@ -523,7 +523,7 @@ export function ProjectDossierView({ onClose }: ProjectDossierViewProps) {
                 <ol className="space-y-1.5 list-decimal pl-4">
                   <li>Push source code including <code>.github/workflows/deploy.yml</code> to the <code>main</code> branch of the GitHub repository.</li>
                   <li>In GitHub Repository Settings → Pages, set Source to <strong>GitHub Actions</strong>.</li>
-                  <li>The automated workflow runs <code>npm ci</code> and <code>npm run build</code>, publishing the compiled <code>dist/</code> folder publicly.</li>
+                  <li>The automated workflow runs <code>npm install --legacy-peer-deps</code> and <code>npm run build</code>, publishing the compiled <code>dist/</code> folder publicly.</li>
                   <li>Verify live HTTPS access, responsive mobile menu behavior, and table booking validation before final PDF export.</li>
                 </ol>
               </div>
