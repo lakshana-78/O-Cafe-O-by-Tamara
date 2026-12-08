@@ -1,0 +1,6 @@
+{
+  "name": "O Café — O by Tamara, Coimbatore",
+  "description": "All-day dining restaurant at O by Tamara, Coimbatore. Explore daily buffets, Kongunadu and global menus, Sunday Brunch, and table reservations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
